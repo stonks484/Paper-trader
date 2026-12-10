@@ -248,11 +248,11 @@
       "ticker": "AAOG",
       "price": 8.99,
       "change_pct": 2.64,
-      "score": 93.5,
-      "confidence": 90.5,
+      "score": 71.5,
+      "confidence": 68.5,
       "rvol": 2.85,
       "rsi": 54.8,
-      "vwap": 0.2352,
+      "vwap": 10.0641,
       "atr": 0.1798,
       "stop": 8.7203,
       "target1": 9.3945,
@@ -261,17 +261,17 @@
       "sec_items": [],
       "data_status": "DELAYED_RESEARCH",
       "small_cap_status": "UNVERIFIED_FREE_DATA",
-      "timestamp": "2026-12-09T22:52:59.426154+00:00"
+      "timestamp": "2026-12-10T10:53:04.269728+00:00"
     },
     {
       "ticker": "AAOX",
       "price": 13.123,
       "change_pct": 2.61,
-      "score": 65.0,
-      "confidence": 64.9,
-      "rvol": 0.34,
+      "score": 67.9,
+      "confidence": 67.8,
+      "rvol": 1.29,
       "rsi": 65.5,
-      "vwap": 14.4411,
+      "vwap": 15.0465,
       "atr": 0.2625,
       "stop": 12.7293,
       "target1": 13.7135,
@@ -280,17 +280,17 @@
       "sec_items": [],
       "data_status": "DELAYED_RESEARCH",
       "small_cap_status": "UNVERIFIED_FREE_DATA",
-      "timestamp": "2026-12-09T22:52:59.321283+00:00"
+      "timestamp": "2026-12-10T10:53:04.506109+00:00"
     },
     {
       "ticker": "AADX",
       "price": 8.81,
       "change_pct": -0.45,
-      "score": 42.6,
-      "confidence": 37.1,
-      "rvol": 2.06,
+      "score": 42.8,
+      "confidence": 37.3,
+      "rvol": 2.08,
       "rsi": 46.6,
-      "vwap": 8.5563,
+      "vwap": 8.5092,
       "atr": 0.1762,
       "stop": 8.5457,
       "target1": 9.2065,
@@ -299,10 +299,10 @@
       "sec_items": [],
       "data_status": "DELAYED_RESEARCH",
       "small_cap_status": "UNVERIFIED_FREE_DATA",
-      "timestamp": "2026-12-09T22:52:59.217545+00:00"
+      "timestamp": "2026-12-10T10:53:04.391999+00:00"
     }
   ],
-  "updated": "2026-12-09T22:52:59.426185+00:00",
+  "updated": "2026-12-10T10:53:04.506139+00:00",
   "data_source": "Yahoo Finance + SEC EDGAR + Nasdaq Trader",
   "data_status": "DELAYED_RESEARCH",
   "free_only": true
